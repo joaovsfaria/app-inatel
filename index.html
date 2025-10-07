@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inatel Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="header-left">
+                <i class="fas fa-bars"></i>
+            </div>
+            <div class="header-center">
+                <img src="assets/logo.png" alt="Logo Inatel" class="logo">
+            </div>
+            <div class="header-right">
+                <i class="fas fa-user-circle"></i>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="card welcome-card">
+                <h2>Olá Raphael!</h2>
+                <p><i class="fas fa-box"></i> Você possui um armário reservado com entrega para hoje...</p>
+                <p><i class="fas fa-receipt"></i> Você possui uma pendência no financeiro...</p>
+            </div>
+
+            <aulas-component id="componente"></aulas-component>
+
+            <div class="card event-card">
+                <div class="event-image-carousel">
+                    <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Festa dos Alunos" class="event-image">
+                    <div class="carousel-nav">
+                        <i class="fas fa-chevron-left"></i>
+                        <i class="fas fa-chevron-right"></i>
+                    </div>
+                </div>
+                <h3>Festa dos Alunos 2025</h3>
+                <p>Venha comemorar a melhor Festa dos Alunos de todos os tempos!</p>
+                <div class="event-details">
+                    <span><i class="fas fa-calendar-alt"></i> 18/05 às 19:00</span>
+                    <span><i class="fas fa-map-marker-alt"></i> Área Esportiva</span>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script_componente.js"></script>
+    </body>
+</html>
