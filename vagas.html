@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inatel - Vagas</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="styles_lista_vagas.css"> 
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="header-left" style="display: flex; align-items: center; gap: 15px;">
+                <a href="index.html" style="color: #333;"><i class="fas fa-arrow-left"></i></a>
+            </div>
+            
+            <div class="header-center" style="font-size: 20px;">
+                Vagas e Estágios
+            </div>
+            
+            <div class="header-right">
+                <i class="fas fa-filter" id="btn-filtro" style="color: #333; cursor: pointer;"></i>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <lista-vagas-component></lista-vagas-component>
+        </main>
+    </div>
+
+    <script src="lista_vagas_component.js"></script>
+    <script src="lista_candidaturas_component.js"></script>
+    <script>
+        // Lógica para abrir o modal fora do componente
+        document.getElementById('btn-filtro').addEventListener('click', () => {
+            const listaVagas = document.querySelector('lista-vagas-component');
+            if (listaVagas && listaVagas.shadowRoot) {
+                listaVagas.shadowRoot.getElementById('filtro-modal').classList.toggle('visible');
+            }
+        });
+    </script>
+</body>
+</html>

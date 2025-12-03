@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "vaga": "Desenvolvedor Front-end Estágio",
+        "empresa": "Tech Solutions LTDA",
+        "data_candidatura": "01/12/2025",
+        "status": "Em Análise"
+    },
+    {
+        "id": 2,
+        "vaga": "Engenheiro de Telecomunicações Pleno",
+        "empresa": "Global Comms",
+        "data_candidatura": "25/11/2025",
+        "status": "Recusado"
+    },
+    {
+        "id": 3,
+        "vaga": "Analista de Dados Júnior",
+        "empresa": "Data Insights",
+        "data_candidatura": "15/11/2025",
+        "status": "Entrevista Agendada"
+    }
+]

@@ -1,0 +1,75 @@
+.candidaturas-container {
+    font-family: sans-serif;
+}
+
+.candidaturas-header p {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.candidatura-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #eee;
+    border-left: 5px solid #126ae2; /* Barra azul para destaque */
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 15px;
+    background-color: #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.item-details {
+    flex-grow: 1;
+}
+
+.vaga-titulo {
+    font-weight: bold;
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.empresa-nome, .data-candidatura {
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 3px;
+    display: flex;
+    align-items: center;
+}
+
+.empresa-nome i, .data-candidatura i {
+    margin-right: 8px;
+    color: #777;
+    font-size: 12px;
+}
+
+/* Estilos de Status */
+.status-tag {
+    padding: 6px 10px;
+    border-radius: 500px;
+    font-size: 11px;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+    white-space: nowrap;
+    min-width: 90px;
+}
+
+.status-pendente {
+    background-color: #ffc107; /* Amarelo */
+}
+
+.status-analise {
+    background-color: #126ae2; /* Azul */
+}
+
+.status-entrevista {
+    background-color: #28a745; /* Verde */
+}
+
+.status-recusado {
+    background-color: #dc3545; /* Vermelho */
+}

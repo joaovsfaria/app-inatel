@@ -1,0 +1,26 @@
+[
+    {
+      "id": 1,
+      "titulo": "Desenvolvedor Front-end Estágio",
+      "empresa": "Tech Solutions LTDA",
+      "local": "Remoto",
+      "tipo": "Estágio",
+      "data_limite": "30/12/2025"
+    },
+    {
+      "id": 2,
+      "titulo": "Engenheiro de Telecomunicações Pleno",
+      "empresa": "Global Comms",
+      "local": "Santa Rita do Sapucaí, MG",
+      "tipo": "Emprego",
+      "data_limite": "15/01/2026"
+    },
+    {
+      "id": 3,
+      "titulo": "Analista de Dados Júnior",
+      "empresa": "Data Insights",
+      "local": "São Paulo, SP",
+      "tipo": "Emprego",
+      "data_limite": "20/12/2025"
+    }
+]
